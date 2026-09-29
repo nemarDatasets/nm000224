@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Imagined speech EEG dataset — short and long words (Nguyen et al. 2017)",
-  "description": "This dataset comprises preprocessed EEG recordings from 6 healthy participants performing imagined speech tasks, specifically discriminating between short and long words ('cooperate' vs 'in'). Data were acquired at 256 Hz using 64 EEG channels and processed with bandpass filtering (8-70 Hz), notch filtering (60 Hz), and artifact removal. The dataset contains 1,200 trials analyzed using Riemannian manifold and relevance vector machine approaches for brain-computer interface applications, achieving mean classification accuracy of 73.3±8.9%. This is a derivative dataset converted from the original MOABB benchmark collection.",
-  "methods_description": "EEG data were acquired using a BrainProducts ActiCHamp system at 256 Hz sampling rate with 64 channels (60 EEG, 4 EOG) in a standard 10-20 montage. Participants performed imagined speech tasks cued by auditory beeps (5 beeps at 1.4 s rhythm) and visual cues, with 5-second analysis windows split into 3 overlapping 2-second epochs. Preprocessing included 5th-order Butterworth bandpass filtering (8-70 Hz), 60 Hz notch filtering, and adaptive EOG artifact removal.",
+  "description": "Preprocessed 64-channel EEG recordings from six healthy participants performing imagined speech of a short word ('in') versus a long word ('cooperate'). The data were band-pass and notch filtered and cleaned of EOG artifacts. They were used to classify imagined speech with Riemannian manifold covariance features and relevance vector machines for brain-computer interface applications. The dataset is re-hosted in BIDS format through the MOABB benchmark collection.",
+  "methods_description": "EEG was acquired with a BrainProducts ActiCHamp system at 256 Hz using 64 channels (60 EEG, 4 EOG) in a standard 10-20 montage. Participants imagined speaking words cued by auditory beeps (5 beeps at 1.4 s rhythm) and visual cues. 5-second analysis windows were split into 3 overlapping 2-second epochs. Preprocessing comprised 5th-order Butterworth band-pass filtering (8-70 Hz), 60 Hz notch filtering, and adaptive EOG artifact removal.",
   "license": "other-open",
   "dataset_type": "derivative",
   "authors": {
@@ -13,19 +13,19 @@
   },
   "keywords": [
     {
-      "term": "imagined speech"
-    },
-    {
       "term": "EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "imagined speech"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "Riemannian manifold"
-    },
-    {
-      "term": "motor imagery"
     },
     {
       "term": "covariance matrix"
@@ -49,16 +49,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "https://nemar.org/dataset/nm000224",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -70,7 +60,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.2 GB (13 files)"
+    "1.15 GB (13 files)"
   ],
   "formats": [
     ".edf",
