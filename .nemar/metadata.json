@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Imagined speech EEG dataset — short and long words (Nguyen et al. 2017)",
-  "description": "Preprocessed 64-channel EEG recordings from six healthy participants performing imagined speech of a short word ('in') versus a long word ('cooperate'). The data were band-pass and notch filtered and cleaned of EOG artifacts. They were used to classify imagined speech with Riemannian manifold covariance features and relevance vector machines for brain-computer interface applications. The dataset is re-hosted in BIDS format through the MOABB benchmark collection.",
-  "methods_description": "EEG was acquired with a BrainProducts ActiCHamp system at 256 Hz using 64 channels (60 EEG, 4 EOG) in a standard 10-20 montage. Participants imagined speaking words cued by auditory beeps (5 beeps at 1.4 s rhythm) and visual cues. 5-second analysis windows were split into 3 overlapping 2-second epochs. Preprocessing comprised 5th-order Butterworth band-pass filtering (8-70 Hz), 60 Hz notch filtering, and adaptive EOG artifact removal.",
+  "description": "Preprocessed 64-channel EEG recordings from 6 healthy participants performing imagined speech of a short word ('in') versus a long word ('cooperate'). The data were originally analyzed with Riemannian manifold covariance features and relevance vector machines for brain-computer interface classification. This BIDS version was converted via the MOABB pipeline and re-hosted on NEMAR.",
+  "methods_description": "EEG was recorded with a BrainProducts ActiCHamp system at 256 Hz using 64 channels (60 EEG, 4 EOG) in a standard 10-20 montage. Participants imagined speech cued by auditory beeps and visual cues, with 5-second analysis windows. Preprocessing comprised 8-70 Hz Butterworth bandpass filtering, 60 Hz notch filtering, and adaptive EOG artifact removal.",
   "license": "other-open",
   "dataset_type": "derivative",
   "authors": {
@@ -20,18 +20,19 @@
     },
     {
       "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "Riemannian manifold"
     },
     {
-      "term": "covariance matrix"
+      "term": "relevance vector machine"
     },
     {
-      "term": "relevance vector machines"
+      "term": "covariance matrix"
     },
     {
       "term": "short vs long words"
@@ -60,16 +61,18 @@
     "eeg"
   ],
   "sizes": [
-    "1.15 GB (13 files)"
+    "1.60 GB (25 files)"
   ],
   "formats": [
-    ".edf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "8188404fc11bee1bcb394e8e232c12605e572ddf4d123132e687fb4b035b7c2f"
+  "source_hash": "ab414d4d2c6f83a91be2ab472174d80f9d979763f0a93f37249114d9430e959e"
 }
